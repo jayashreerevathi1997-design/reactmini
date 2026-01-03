@@ -1,0 +1,150 @@
+.bio-card {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: white;
+}
+
+.bio-name {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.bio-age {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin-bottom: 15px;
+}
+
+.bio-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* 3. Counter Styles */
+.counter-card {
+  max-width: 300px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: white;
+}
+
+.counter-value {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.counter-btn {
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #11998e;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.counter-btn:hover {
+  transform: scale(1.05);
+}
+
+/* 4. Hobbies List Styles */
+.hobbies-card {
+  max-width: 350px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  color: white;
+}
+
+.hobbies-card h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.hobbies-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hobby-item {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px 20px;
+  margin: 8px 0;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.hobby-item:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* 6. Click Counter (Class) Styles */
+.click-counter-card {
+  max-width: 300px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: white;
+}
+
+/* 7. Show/Hide Text Styles */
+.show-hide-card {
+  max-width: 350px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #5433ff 0%, #20bdff 50%, #a5fecb 100%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  color: white;
+}
+
+.show-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.hide-text {
+  font-size: 1rem;
+  opacity: 0.7;
+  font-style: italic;
+}
+
+/* 8. Timer Styles */
+.timer-card {
+  max-width: 350px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  color: white;
+}
+
+.timer-display {
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-family: monospace;
+  margin-top: 15px;
+  letter-spacing: 2px;
+}
